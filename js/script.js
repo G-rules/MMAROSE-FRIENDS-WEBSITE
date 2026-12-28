@@ -107,3 +107,22 @@
     img.addEventListener('error', () => img.closest('.gallery-item')?.classList.add('image-placeholder'));
   });
 })();
+
+// Drop down menu for events
+function toggleEvents() {
+    const menu = document.getElementById("eventsMenu");
+    const dropdown = document.querySelector(".events-dropdown");
+
+    menu.classList.toggle("show");
+    dropdown.classList.toggle("active");
+}
+
+// Close dropdown when clicking outside
+document.addEventListener("click", function(event) {
+    const dropdown = document.querySelector(".events-dropdown");
+
+    if (!dropdown.contains(event.target)) {
+        document.getElementById("eventsMenu").classList.remove("show");
+        dropdown.classList.remove("active");
+    }
+});

@@ -53,7 +53,19 @@
   <a class="wordmark" href="index.html" aria-label="MmaRose and Friends home"><span class="wordmark-mark">MR&F</span><span>KOTA<br>STREET VIBES</span></a>
   <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav"><span></span><span></span><span class="sr-only">Toggle navigation</span></button>
   <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
-    <a href="index.html#route-map">Map <sup>↘</sup></a><a href="event-1.html">Events 01</a><a href="event-2.html">Events 02</a><a href="event-3.html">Events 03</a><a href="index.html#socials">Socials <sup>↗</sup></a>
+    <!--drop down menu for events-->
+    <a href="index.html#route-map">Map <sup>↘</sup></a><div class="events-dropdown">
+    <button class="events-btn" onclick="toggleEvents()">
+        Explore Events
+        <span id="dropdown-icon">⌄</span>
+    </button>
+
+    <div class="events-menu" id="eventsMenu">
+        <a href="event-1.html">Events 01</a>
+        <a href="event-2.html">Events 02</a>
+        <a href="event-3.html">Events 03</a>
+    </div>
+</div><a href="index.html#socials">Socials <sup>↗</sup></a>
   </nav>
   <a class="header-cta" href="index.html#route-map">Explore editions <span>↗</span></a>
 </header>
@@ -62,9 +74,9 @@
   <div class="hero-backdrop"></div>
   <div class="hero-meta mono"><span>COMMUNITY / FOOD / SOUND</span><span>EST. MMAROSE & FRIENDS</span></div>
   <div class="hero-content"><p class="eyebrow">A street-food gathering with a big heart</p>
-    <h1 id="hero-title"><span class="w" style="--i:0">GOOD</span> <span class="w" style="--i:1">FOOD.</span><br><em><span class="w" style="--i:2">LOUD</span></em> <span class="w" style="--i:3">CULTURE.</span><br><span class="w" style="--i:4">REAL</span> <span class="w" style="--i:5">PEOPLE.</span></h1>
+    <h1 id="hero-title"><span class="w" style="--i:0">GOOD</span> <span class="w" style="--i:1">FOOD.</span><br><em><span class="w" style="--i:2">SHARED</span></em> <span class="w" style="--i:3">WITH.</span><br><span class="w" style="--i:4">REAL</span> <span class="w" style="--i:5">FOODIES.</span></h1>
     <p class="hero-intro">A celebration of kota, music and the people who make every street-vibe unforgettable.</p>
-    <a class="round-link" href="#route-map">Explore the journey <span>↘</span></a>
+    <a class="round-link" href="#route-map">Explore the journey </a>
   </div>
   <div class="hero-logo-stage" aria-label="MmaRose and Friends Kota Street Vibes logo">
     <div class="logo-orbit orbit-one"></div><div class="logo-orbit orbit-two"></div><div class="logo-platform"></div>
@@ -82,7 +94,7 @@
 </section>
 
 <section class="map-section section-pad" id="route-map">
-  <div class="section-heading"><div><p class="section-index mono">[ 002 — THE JOURNEY ]</p><h2>Three stops.<br><span>One street culture.</span></h2></div><p class="section-note">Trace the Kota Street Vibes journey. Select a stop to open its edition archive.</p></div>
+  <div class="section-heading"><div><p class="section-index mono">THE JOURNEY </p><h2>Three stops.<br><span>One street culture.</span></h2></div><p class="section-note">Trace the Kota Street Vibes journey. Select a stop to open its edition archive.</p></div>
   <div class="map-shell">
     <div class="map-topline mono"><span>ROUTE INDEX / 01—03</span><span class="map-live"><i></i> COMMUNITY ROUTE</span><span>NOT TO SCALE</span></div>
     <div class="map-canvas" role="group" aria-label="Illustrated route map connecting the three event editions">
@@ -112,9 +124,9 @@
   <p class="map-disclaimer mono">ILLUSTRATIVE BRAND ROUTE — POSITIONS ARE CONCEPTUAL, NOT GEOGRAPHIC DIRECTIONS.</p>
 </section>
 
-<section class="manifesto section-pad"><p class="section-index mono">[ 003 — OUR RECIPE ]</p><div class="manifesto-content"><span class="manifesto-small mono">THE STREET VIBES FORMULA</span><h2>BIG KOTA.<br><em>BIGGER</em> ENERGY.</h2><div class="manifesto-bottom"><p>Good people, proper street food, music that moves you and memories that travel home with you.</p><span class="manifesto-symbol"></span></div></div></section>
+<section class="manifesto section-pad"><p class="section-index mono">OUR RECIPE </p><div class="manifesto-content"><span class="manifesto-small mono">THE STREET VIBES FORMULA</span><h2>BIG KOTA.<br><em>BIGGER</em> ENERGY.</h2><div class="manifesto-bottom"><p>Good people, proper street food, music that moves you and memories that travel home with you.</p><span class="manifesto-symbol"></span></div></div></section>
 
-<section class="social-section section-pad" id="socials"><div><p class="section-index mono">[ 004 — STAY CONNECTED ]</p><h2>Catch the vibe.<br><span>Keep in touch.</span></h2></div>
+<section class="social-section section-pad" id="socials"><div><p class="section-index mono"> STAY CONNECTED </p><h2>Catch the vibe.<br><span>Keep in touch.</span></h2></div>
   <div class="social-grid">
     <a href="https://www.instagram.com/reel/DXEtwAyCACd/?fqnt=M2pveGR6ZzFpb2t3" target="_blank" rel="noopener" class="social-link"><span>Instagram</span><b>↗</b></a>
     <a href="https://vt.tiktok.com/ZSGn16nVT/" target="_blank" rel="noopener" class="social-link"><span>TikTok</span><b>↗</b></a>
