@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#f4efe5">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&family=Syne:wght@500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+<script src="js/script.js" defer></script><meta name="description" content="MmaRose & Friends Kota Street Vibes — a celebration of kota, music, community and street culture."><title>MmaRose & Friends — Kota Street Vibes</title>
+<style>
+/* Uses `translate` and `scale`, so existing hover and tilt `transform`s keep working.
+   Everything is skipped for visitors who prefer reduced motion. */
+@media (prefers-reduced-motion:no-preference){
+
+  /* ---------- Hero entrance (plays on page load) ---------- */
+  @keyframes hero-up{from{opacity:0;translate:0 24px}}
+  @keyframes hero-word{from{opacity:0;translate:0 .6em;filter:blur(6px)}}
+  @keyframes hero-pop{from{opacity:0;scale:.4}}
+
+  .hero .eyebrow{animation:hero-up .6s ease-out .1s backwards}
+  .hero h1 .w{display:inline-block;animation:hero-word .7s cubic-bezier(.2,.7,.2,1) backwards;animation-delay:calc(.25s + var(--i) * .12s)}
+  .hero-intro{animation:hero-up .7s ease-out 1.15s backwards}
+  .hero .round-link{animation:hero-up .7s ease-out 1.4s backwards}
+  .header-cta{animation:hero-up .6s ease-out 1.6s backwards}
+  .hero-sticker{animation:hero-pop .6s cubic-bezier(.3,1.6,.5,1) 1.7s backwards}
+
+  /* ---------- Scroll animations (supported browsers only) ---------- */
+  @supports (animation-timeline:view()){
+    @keyframes sa-rise{from{opacity:0;translate:0 40px}}
+    @keyframes sa-slide{from{opacity:0;translate:-36px 0}}
+    @keyframes sa-pop{from{opacity:0;scale:.92}}
+    @keyframes sa-drift{to{translate:0 70px;opacity:.35}}
+
+    .intro-copy,.section-heading,.map-shell,.social-section h2,.edition-card,.social-link{animation:sa-rise linear both;animation-timeline:view();animation-range:entry 0% entry 80%}
+    .edition-card:nth-child(3n+2),.social-link:nth-child(even){animation-range:entry 10% entry 90%}
+    .edition-card:nth-child(3n){animation-range:entry 20% entry 100%}
+    .intro-stamp{animation:sa-pop linear both;animation-timeline:view();animation-range:entry 0% entry 90%}
+
+    .manifesto{view-timeline-name:--sa-manifesto}
+    .manifesto h2{animation:sa-slide linear both;animation-timeline:--sa-manifesto;animation-range:entry 20% cover 45%}
+    .manifesto-bottom{animation:sa-rise linear both;animation-timeline:--sa-manifesto;animation-range:entry 40% cover 50%}
+
+    .hero-logo-stage{animation:sa-drift linear both;animation-timeline:scroll(root);animation-range:0 700px}
+  }
+}
+
+/* Manifesto background image: the first layer is an orange tint over the photo */
+.manifesto{background:linear-gradient(rgba(237, 100, 29, 0.08), rgba(237, 100, 29, 0.08)),url('assets/BigKota.jpeg') center/cover no-repeat}
+</style>
+</head>
+<body class="home-page"><div class="page-grain" aria-hidden="true"></div>
+<header class="site-header">
+  <a class="wordmark" href="index.html" aria-label="MmaRose and Friends home"><span class="wordmark-mark">MR&F</span><span>KOTA<br>STREET VIBES</span></a>
+  <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav"><span></span><span></span><span class="sr-only">Toggle navigation</span></button>
+  <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
+    <a href="index.html#route-map">Map <sup>↘</sup></a><a href="event-1.html">Events 01</a><a href="event-2.html">Events 02</a><a href="event-3.html">Events 03</a><a href="index.html#socials">Socials <sup>↗</sup></a>
+  </nav>
+  <a class="header-cta" href="index.html#route-map">Explore editions <span>↗</span></a>
+</header>
+<main>
+<section class="hero" aria-labelledby="hero-title">
+  <div class="hero-backdrop"></div>
+  <div class="hero-meta mono"><span>COMMUNITY / FOOD / SOUND</span><span>EST. MMAROSE & FRIENDS</span></div>
+  <div class="hero-content"><p class="eyebrow">A street-food gathering with a big heart</p>
+    <h1 id="hero-title"><span class="w" style="--i:0">GOOD</span> <span class="w" style="--i:1">FOOD.</span><br><em><span class="w" style="--i:2">LOUD</span></em> <span class="w" style="--i:3">CULTURE.</span><br><span class="w" style="--i:4">REAL</span> <span class="w" style="--i:5">PEOPLE.</span></h1>
+    <p class="hero-intro">A celebration of kota, music and the people who make every street-vibe unforgettable.</p>
+    <a class="round-link" href="#route-map">Explore the journey <span>↘</span></a>
+  </div>
+  <div class="hero-logo-stage" aria-label="MmaRose and Friends Kota Street Vibes logo">
+    <div class="logo-orbit orbit-one"></div><div class="logo-orbit orbit-two"></div><div class="logo-platform"></div>
+    <img class="hero-logo tilt-logo" src="assets/logo.png" alt="MmaRose & Friends Kota Street-Vibes logo">
+    <span class="logo-caption mono">THE KOTA CULTURE CLUB / SA</span>
+  </div>
+  <div class="hero-bottom mono"><span>01—03 / THE EDITIONS</span><span>SCROLL TO EXPLORE ↓</span><span>STREET CULTURE / SOUTH AFRICA</span></div>
+  <span class="hero-sticker">KOTA<br>FIRST.</span>
+</section>
+
+<section class="intro-strip section-pad">
+  <p class="section-index mono">[ 001 — THE IDEA ]</p>
+  <div class="intro-copy"><h2>More than a kota.<br><span>It's a whole vibe.</span></h2><p>From the first bite to the last track, Kota Street Vibes brings people together around South Africa's much-loved street-food culture. Explore the editions, revisit the moments and follow the route.</p></div>
+  <div class="intro-stamp"><span>MADE OF</span><strong>GOOD<br>ENERGY</strong><span>AND EXTRA SAUCE</span></div>
+</section>
+
+<section class="map-section section-pad" id="route-map">
+  <div class="section-heading"><div><p class="section-index mono">[ 002 — THE JOURNEY ]</p><h2>Three stops.<br><span>One street culture.</span></h2></div><p class="section-note">Trace the Kota Street Vibes journey. Select a stop to open its edition archive.</p></div>
+  <div class="map-shell">
+    <div class="map-topline mono"><span>ROUTE INDEX / 01—03</span><span class="map-live"><i></i> COMMUNITY ROUTE</span><span>NOT TO SCALE</span></div>
+    <div class="map-canvas" role="group" aria-label="Illustrated route map connecting the three event editions">
+      <svg class="street-map" viewBox="0 0 1100 570" role="img" aria-labelledby="map-title map-desc" preserveAspectRatio="xMidYMid slice">
+        <title id="map-title">Kota Street Vibes illustrated route</title><desc id="map-desc">An abstract street grid connects three event stops. Select a numbered pin to view an edition.</desc>
+        <defs><pattern id="smallGrid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#d8d0c0" stroke-width=".6"/></pattern></defs>
+        <rect width="1100" height="570" fill="#e9e2d3"/><rect width="1100" height="570" fill="url(#smallGrid)"/>
+        <g fill="none" stroke="#f8f4eb" stroke-width="25"><path d="M-30 150H1130M-30 365H1130M180 -20V600M465 -20V600M805 -20V600M1010 -20V600"/><path d="M-20 490L1090 45"/></g>
+        <g fill="none" stroke="#c7beaa" stroke-width="1.5"><path d="M-30 150H1130M-30 365H1130M180 -20V600M465 -20V600M805 -20V600M1010 -20V600"/></g>
+        <g fill="#d9d0bd"><rect x="48" y="38" width="92" height="65" rx="5"/><rect x="245" y="44" width="155" height="74" rx="5"/><rect x="520" y="48" width="190" height="65" rx="5"/><rect x="860" y="54" width="110" height="70" rx="5"/><rect x="45" y="220" width="95" height="90" rx="5"/><rect x="250" y="220" width="160" height="110" rx="5"/><rect x="530" y="220" width="200" height="110" rx="5"/><rect x="860" y="220" width="140" height="100" rx="5"/><rect x="55" y="420" width="105" height="95" rx="5"/><rect x="260" y="420" width="145" height="95" rx="5"/><rect x="550" y="420" width="175" height="95" rx="5"/><rect x="865" y="420" width="125" height="95" rx="5"/></g>
+        <g fill="#827b6e" font-family="JetBrains Mono,monospace" font-size="11" letter-spacing="1.5"><text x="55" y="28">NORTH BLOCK</text><text x="250" y="207">MARKET DISTRICT</text><text x="540" y="205">THE MEETING POINT</text><text x="860" y="405">SOUTH SIDE</text><text x="45" y="550">KOTA CULTURE / SOUTH AFRICA</text></g>
+        <path class="route-line" d="M170 425 C255 350 325 320 440 285 S670 220 770 280 S900 360 975 150" fill="none" stroke="#e85b16" stroke-width="5" stroke-linecap="round" stroke-dasharray="11 13"/>
+        <path class="route-progress" d="M170 425 C255 350 325 320 440 285 S670 220 770 280 S900 360 975 150" fill="none" stroke="#f4b13b" stroke-width="2" stroke-dasharray="2 14"/>
+      </svg>
+      <button class="map-pin pin-one" type="button" data-event="1" aria-label="Open Edition 1 details"><span class="pin-number">01</span><span class="pin-label">THE BEGINNING</span></button>
+      <button class="map-pin pin-two" type="button" data-event="2" aria-label="Open Edition 2 details"><span class="pin-number">02</span><span class="pin-label">THE LINK-UP</span></button>
+      <button class="map-pin pin-three" type="button" data-event="3" aria-label="Open Edition 3 details"><span class="pin-number">03</span><span class="pin-label">NEXT CHAPTER</span></button>
+      <div class="map-preview" id="map-preview" aria-live="polite"><span class="preview-kicker mono">SELECT A STOP ↗</span><strong>Follow the route.</strong><span>Tap a pin to preview an edition.</span></div><div class="map-compass mono">N<br><b>↑</b></div>
+    </div>
+    <div class="map-bottomline mono"><span>START / STOP 01</span><span>THE ROUTE CONTINUES →</span><span>DESTINATION / STOP 03</span></div>
+  </div>
+  <div class="edition-index" aria-label="Event edition links">
+    <a class="edition-card" href="event-1.html"><span class="edition-no mono">EDITION / 01</span><span class="edition-name">The beginning</span><span class="edition-detail">Date & venue to be confirmed</span><span class="edition-arrow">↗</span></a>
+    <a class="edition-card" href="event-2.html"><span class="edition-no mono">EDITION / 02</span><span class="edition-name">Kota Street Vibes 2.0</span><span class="edition-detail">Lapologa Resort · Temba</span><span class="edition-arrow">↗</span></a>
+    <a class="edition-card" href="event-3.html"><span class="edition-no mono">EDITION / 03</span><span class="edition-name">The next chapter</span><span class="edition-detail">20 March 2027 · Planned</span><span class="edition-arrow">↗</span></a>
+  </div>
+  <p class="map-disclaimer mono">ILLUSTRATIVE BRAND ROUTE — POSITIONS ARE CONCEPTUAL, NOT GEOGRAPHIC DIRECTIONS.</p>
+</section>
+
+<section class="manifesto section-pad"><p class="section-index mono">[ 003 — OUR RECIPE ]</p><div class="manifesto-content"><span class="manifesto-small mono">THE STREET VIBES FORMULA</span><h2>BIG KOTA.<br><em>BIGGER</em> ENERGY.</h2><div class="manifesto-bottom"><p>Good people, proper street food, music that moves you and memories that travel home with you.</p><span class="manifesto-symbol"></span></div></div></section>
+
+<section class="social-section section-pad" id="socials"><div><p class="section-index mono">[ 004 — STAY CONNECTED ]</p><h2>Catch the vibe.<br><span>Keep in touch.</span></h2></div>
+  <div class="social-grid">
+    <a href="https://www.instagram.com/reel/DXEtwAyCACd/?fqnt=M2pveGR6ZzFpb2t3" target="_blank" rel="noopener" class="social-link"><span>Instagram</span><b>↗</b></a>
+    <a href="https://vt.tiktok.com/ZSGn16nVT/" target="_blank" rel="noopener" class="social-link"><span>TikTok</span><b>↗</b></a>
+    <a href="https://www.facebook.com/share/p/1e8kYfPtC3/" target="_blank" rel="noopener" class="social-link"><span>Facebook</span><b>↗</b></a>
+    <a href="https://wa.me/27687054429" target="_blank" rel="noopener" class="social-link"><span>WhatsApp</span><b>↗</b><small>MMAROSE MANAGEMENT</small></a>
+  </div>
+</section>
+</main><footer class="site-footer"><a class="footer-brand" href="index.html">MmaRose<span>&</span>Friends</a><span class="mono">KOTA STREET VIBES</span><a href="#" class="back-top">BACK TO TOP ↑</a></footer></body></html>
